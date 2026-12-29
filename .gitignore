@@ -1,0 +1,15 @@
+# Exclude huge raw dataset exceeding GitHub's 100 MB file limit
+# (Automatically downloaded via src/01_download_and_extract.py)
+*.tsv.gz
+!data/AlphaMissense_gene_hg38.tsv.gz
+data/AlphaMissense_hg38.tsv.gz
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / Office temp files
+~$*
+.DS_Store
+Thumbs.db

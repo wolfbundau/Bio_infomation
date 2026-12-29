@@ -1,0 +1,62 @@
+{
+  "BRCA1": {
+    "uniprot_id": "P38398",
+    "entry_name": "BRCA1_HUMAN",
+    "protein_name": "Breast cancer type 1 susceptibility protein",
+    "length_aa": 1863
+  },
+  "BRCA2": {
+    "uniprot_id": "P51587",
+    "entry_name": "BRCA2_HUMAN",
+    "protein_name": "Breast cancer type 2 susceptibility protein",
+    "length_aa": 3418
+  },
+  "PALB2": {
+    "uniprot_id": "Q86YC2",
+    "entry_name": "PALB2_HUMAN",
+    "protein_name": "Partner and localizer of BRCA2",
+    "length_aa": 1186
+  },
+  "ATM": {
+    "uniprot_id": "Q13315",
+    "entry_name": "ATM_HUMAN",
+    "protein_name": "Serine-protein kinase ATM",
+    "length_aa": 3056
+  },
+  "POLE": {
+    "uniprot_id": "Q07864",
+    "entry_name": "DPOE1_HUMAN",
+    "protein_name": "DNA polymerase epsilon catalytic subunit A",
+    "length_aa": 2286
+  },
+  "TP53": {
+    "uniprot_id": "P04637",
+    "entry_name": "P53_HUMAN",
+    "protein_name": "Cellular tumor antigen p53",
+    "length_aa": 393
+  },
+  "GCK": {
+    "uniprot_id": "P35557",
+    "entry_name": "HXK4_HUMAN",
+    "protein_name": "Hexokinase-4",
+    "length_aa": 465
+  },
+  "KRAS": {
+    "uniprot_id": "P01116",
+    "entry_name": "RASK_HUMAN",
+    "protein_name": "GTPase KRas",
+    "length_aa": 189
+  },
+  "IDH1": {
+    "uniprot_id": "O75874",
+    "entry_name": "IDHC_HUMAN",
+    "protein_name": "Isocitrate dehydrogenase [NADP] cytoplasmic",
+    "length_aa": 414
+  },
+  "EGFR": {
+    "uniprot_id": "P00533",
+    "entry_name": "EGFR_HUMAN",
+    "protein_name": "Epidermal growth factor receptor",
+    "length_aa": 1210
+  }
+}
